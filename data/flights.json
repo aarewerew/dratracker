@@ -1,7 +1,31 @@
 {
   "airport": "KDRA",
-  "updated": "2026-12-06T18:00:53.516089+00:00",
+  "updated": "2026-12-07T00:25:02.084439+00:00",
   "events": [
+    {
+      "direction": "departure",
+      "icao24": "ab6a1b",
+      "callsign": "CXK1004",
+      "first_seen": 1796595250,
+      "last_seen": 1796598284,
+      "other_airport": "\u2014"
+    },
+    {
+      "direction": "arrival",
+      "icao24": "a09a74",
+      "callsign": "N138RV",
+      "first_seen": 1796594328,
+      "last_seen": 1796594787,
+      "other_airport": "NV74"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a1b472",
+      "callsign": "N209LF",
+      "first_seen": 1796529652,
+      "last_seen": 1796531173,
+      "other_airport": "KVGT"
+    },
     {
       "direction": "departure",
       "icao24": "a99143",
