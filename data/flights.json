@@ -1,7 +1,15 @@
 {
   "airport": "KDRA",
-  "updated": "2026-12-13T09:10:08.872115+00:00",
+  "updated": "2026-12-14T01:09:44.289181+00:00",
   "events": [
+    {
+      "direction": "departure",
+      "icao24": "adce1a",
+      "callsign": "JANET09",
+      "first_seen": 1797206002,
+      "last_seen": 1797207262,
+      "other_airport": "\u2014"
+    },
     {
       "direction": "departure",
       "icao24": "ab6a1b",
