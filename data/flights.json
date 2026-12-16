@@ -1,7 +1,127 @@
 {
   "airport": "KDRA",
-  "updated": "2026-12-15T15:30:19.096073+00:00",
+  "updated": "2026-12-16T08:43:19.944834+00:00",
   "events": [
+    {
+      "direction": "departure",
+      "icao24": "a3685d",
+      "callsign": "JANET36",
+      "first_seen": 1797394657,
+      "last_seen": 1797395687,
+      "other_airport": "\u2014"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a2ec0c",
+      "callsign": "JANET14",
+      "first_seen": 1797392229,
+      "last_seen": 1797393361,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "arrival",
+      "icao24": "a2ec0c",
+      "callsign": "JANET83",
+      "first_seen": 1797387414,
+      "last_seen": 1797388055,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a3685d",
+      "callsign": "JANET68",
+      "first_seen": 1797384511,
+      "last_seen": 1797385731,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a2ec0c",
+      "callsign": "JANET48",
+      "first_seen": 1797378042,
+      "last_seen": 1797379228,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "abcac9",
+      "callsign": "JANET16",
+      "first_seen": 1797376602,
+      "last_seen": 1797377578,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a3685d",
+      "callsign": "JANET74",
+      "first_seen": 1797375801,
+      "last_seen": 1797376927,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "abf0fd",
+      "callsign": "JANET82",
+      "first_seen": 1797373233,
+      "last_seen": 1797374371,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "abcac9",
+      "callsign": "JANET86",
+      "first_seen": 1797369563,
+      "last_seen": 1797370540,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "arrival",
+      "icao24": "a2ec0c",
+      "callsign": "JANET47",
+      "first_seen": 1797368072,
+      "last_seen": 1797368709,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a2ec0c",
+      "callsign": "JANET13",
+      "first_seen": 1797361935,
+      "last_seen": 1797362856,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "arrival",
+      "icao24": "a2ec0c",
+      "callsign": "JANET53",
+      "first_seen": 1797350972,
+      "last_seen": 1797351616,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "abf0fd",
+      "callsign": "JANET76",
+      "first_seen": 1797346456,
+      "last_seen": 1797347610,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "arrival",
+      "icao24": "abf0fd",
+      "callsign": "JANET65",
+      "first_seen": 1797342070,
+      "last_seen": 1797342714,
+      "other_airport": "KLAS"
+    },
+    {
+      "direction": "departure",
+      "icao24": "a2ec0c",
+      "callsign": "JANET24",
+      "first_seen": 1797340711,
+      "last_seen": 1797341507,
+      "other_airport": "KLAS"
+    },
     {
       "direction": "departure",
       "icao24": "adce1a",
