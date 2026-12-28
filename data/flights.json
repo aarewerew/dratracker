@@ -1,7 +1,15 @@
 {
   "airport": "KDRA",
-  "updated": "2026-12-27T19:53:43.330578+00:00",
+  "updated": "2026-12-28T01:23:30.837267+00:00",
   "events": [
+    {
+      "direction": "arrival",
+      "icao24": "a36d79",
+      "callsign": "N32RL",
+      "first_seen": 1798387138,
+      "last_seen": 1798393567,
+      "other_airport": "KO22"
+    },
     {
       "direction": "arrival",
       "icao24": "a274f3",
